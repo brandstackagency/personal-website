@@ -24,7 +24,7 @@ export default function MyBrandsSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 max-w-5xl mx-auto">
           {/* Brandstack - boutique growth marketing agency */}
           <a
-            href="https://www.brandstackagency.com"
+            href="https://www.brandstackagency.site"
             target="_blank"
             rel="noopener noreferrer"
             ref={card1Ref}
